@@ -25,8 +25,8 @@
 
 defined('MOODLE_INTERNAL') || die();
 
-$plugin->version = 2026101400;
-$plugin->release = "2.0.9";
+$plugin->version = 2026120800;
+$plugin->release = "2.0.10";
 $plugin->requires = 2021041900;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->component = "block_rate";
